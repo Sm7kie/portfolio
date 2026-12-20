@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0c">
+  <meta name="description" content="Bhavya Savaliya, computer engineering student in Surat. Explore wireless security projects, field notes and responsible disclosures.">
+  <title>Bhavya Savaliya — Offensive security</title>
+  <link rel="icon" href="assets/cube.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="intro.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="shared.js"></script>
+  <script defer src="studio.js"></script>
+  <script defer src="intro.js"></script>
+</head>
+<body class="intro">
+  <div class="launch">
+    <header>
+      <a class="home" href="index.html" aria-label="Replay introduction"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="m2 2 8 8-8 8m10-1h10"/></svg>bhavya.sh</a>
+      <a href="blog/index.html">blog</a>
+      <a href="https://www.linkedin.com/in/bhavyasavaliya" target="_blank" rel="noopener">linkedin ↗</a>
+    </header>
+    <main aria-label="Animated code editor">
+      <h1>Bhavya Savaliya — offensive security</h1>
+      <div id="buffers" aria-hidden="true"></div>
+      <div id="message" aria-hidden="true"></div>
+      <div id="eye" aria-hidden="true"><canvas></canvas><span>['pupil:u'] <output></output></span></div>
+    </main>
+    <div class="input-view" aria-hidden="true">
+      <canvas id="hands"></canvas>
+      <div id="keys"></div>
+    </div>
+    <footer>
+      <strong>// Bhavya Savaliya · offensive security</strong>
+      <button id="motion" aria-label="Pause intro" title="Pause intro">Ⅱ</button>
+      <button id="theme"><span>❯_</span> :theme</button>
+      <a id="enter" href="site/index.html">enter ↩</a>
+    </footer>
+  </div>
+  <canvas id="look" aria-hidden="true"></canvas>
+  <canvas id="portal" hidden aria-hidden="true"></canvas>
+  <dialog id="menu" aria-label="Color scheme">
+    <span class="legend">colorscheme</span>
+    <label>:<input placeholder="filter" aria-label="Filter themes" spellcheck="false" autocomplete="off"></label>
+    <div id="options"></div><small></small>
+  </dialog>
+</body>
+</html>
