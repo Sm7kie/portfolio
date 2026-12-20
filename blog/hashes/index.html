@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hash Auditor and the limits of auto-detection — Bhavya Savaliya</title>
+  <meta name="description" content="Why a tool can recognize a format and still be uncertain about the algorithm.">
+  <link rel="stylesheet" href="../../blog/reader.css">
+  <link rel="icon" href="../../assets/cube.svg">
+</head>
+<body>
+  <nav><a href="../../index.html">home</a> <a href="../../site/index.html#blog">editor</a> <a href="../../blog/index.html">blog</a></nav>
+  <main>
+    <h1>Hash Auditor and the limits of auto-detection</h1>
+    <div class="meta">tooling · Bhavya Savaliya</div>
+    <p>One feature of my command-line tool is automatic hash detection. The interesting part is deciding what the tool can say with confidence. A string of 64 hexadecimal characters represents 32 bytes. It does not tell us how those bytes were produced.</p>
+    <h2>Format and context</h2><p>Some stored values include a recognizable prefix. Others contain a bare digest, with the salt and parameters stored separately. These two inputs deserve different answers, even when their digest lengths match.</p>
+    <h2>A better result</h2><p>I think of detection as a shortlist. The program can explain what matches, which algorithms the local OpenSSL installation supports and what context is missing. An explicit unknown is a useful result when the alternative would be a guess.</p>
+    <nav class="next"><a href="../../site/index.html#hash-auditor">related work</a><a href="../reporting/index.html">next note →</a></nav>
+  </main>
+  <footer>Bhavya Savaliya · <a href="../../site/index.html#contact">contact</a></footer>
+</body>
+</html>

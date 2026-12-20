@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0c">
+  <meta name="description" content="Bhavya Savaliya's interactive security portfolio. Field notes on wireless security, custom tools and responsible disclosure, projects and experience.">
+  <title>Bhavya Savaliya — Field notes</title>
+  <link rel="icon" href="../assets/cube.svg">
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="../assets/vendor/gsap.min.js"></script>
+  <script defer src="../assets/vendor/three.min.js"></script>
+  <script defer src="../shared.js"></script>
+  <script defer src="../studio.js"></script>
+  <script defer src="../notes.js"></script>
+  <script defer src="../script.js"></script>
+</head>
+<body>
+  <div class="desk">
+    <header>
+      <a class="home" href="../index.html"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="m2 2 8 8-8 8m10-1h10"/></svg>bhavya.sh</a>
+      <a class="journal" href="../blog/index.html">blog</a>
+      <a class="external social" href="https://www.linkedin.com/in/bhavyasavaliya" target="_blank" rel="noopener">linkedin</a>
+      <a class="external pdf" href="../Bhavya-Savaliya_Resume.pdf" target="_blank" rel="noopener">resume</a>
+      <button id="palette" title="Switch theme" aria-label="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16Z" fill="currentColor"/></svg></button>
+    </header>
+    <main>
+      <nav aria-label="Portfolio wheel">
+        <button id="mobile-path" aria-expanded="false" aria-controls="wheel"><span>~/portfolio/<strong>blog/</strong></span> <span>↓</span></button>
+        <div id="wheel">
+          <canvas id="orbit" aria-hidden="true"></canvas>
+          <div id="cards"></div>
+          <div class="hint">scroll · drag the wheel</div>
+        </div>
+      </nav>
+      <div class="shell" tabindex="-1">
+        <div class="path"><span></span><button id="help" title="Show commands" aria-label="Show commands">?</button></div>
+        <article id="output" aria-live="polite"></article>
+        <div id="log" role="log"></div>
+        <form autocomplete="off">
+          <div class="identity"><span>bhavya</span>@lab <b id="cwd">~/blog</b></div>
+          <label><b>❯</b><input aria-label="Terminal command" name="command" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="100"><i></i></label>
+        </form>
+      </div>
+      <aside aria-label="Interactive instruments">
+        <button id="eye" title="Toggle eye tracking" aria-label="Toggle eye tracking" aria-pressed="true">
+          <canvas aria-hidden="true"></canvas>
+          <span><b>pupil</b> <output>0.50, 0.50</output></span>
+        </button>
+        <div id="sculpture">
+          <canvas tabindex="0" aria-label="3D model. Drag or use arrow keys to turn. Double click to reset."></canvas>
+          <div class="model-tools">
+            <button id="model-mode" title="Change mesh display"><span>torus</span> <b>⟳</b></button>
+            <button id="expand" aria-label="Expand 3D model" title="Expand 3D model">⛶</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <footer>
+      <div class="signature">
+        <a href="#whoami">BHAVYA SAVALIYA</a>
+        <div><button id="prev" aria-label="Previous section">↑</button><button id="next" aria-label="Next section">↓</button> wheel <span>·</span> ←→ shot <span>·</span> ↵ open <span>·</span> <button id="colon">: cmd</button></div>
+      </div>
+      <div class="meters">
+        <div><small id="count-type">entries</small><output id="count">4</output></div>
+        <button id="worm" title="Toggle the worm"><small>worm</small><output>asleep</output></button>
+        <button id="tracking" title="Toggle eye tracking"><small>eye</small><output>tracking</output></button>
+        <button id="ghost" title="Toggle virtual hands"><small>ghost</small><output>idle</output></button>
+        <div id="local"><small>Surat · IN</small><time></time></div>
+      </div>
+      <canvas id="pet" aria-hidden="true"></canvas>
+    </footer>
+    <div class="input-view">
+      <canvas id="hands" aria-hidden="true"></canvas>
+      <div id="keys" aria-label="Virtual keyboard"></div>
+    </div>
+  </div>
+  <canvas id="look" aria-hidden="true"></canvas>
+  <dialog id="viewer" aria-label="Inspect 3D model">
+    <div class="viewer-bar"><span>3D / drag to rotate</span><button id="pause">pause</button><button id="close-view">close ×</button></div>
+  </dialog>
+  <template id="honors"><ul class="honors">
+        <li><a class="external" href="https://hhs.responsibledisclosure.com/hc/en-us/articles/1500000280921-Acknowledgments" target="_blank" rel="noopener" aria-label="U.S. Department of Health and Human Services acknowledgments">
+          
+          U.S. Dept. of Health &amp; Human Services</a></li>
+        <li><a class="external" href="https://www.gea.com/en/about-us/information-security/products/responsible-disclosure-of-security-issues/hall-of-fame/" target="_blank" rel="noopener">GEA Group</a></li>
+        <li><a class="external" href="https://www.telekom.com/en/about-us/data-privacy-and-security/hacking-and-testing/acknowledgments#b" target="_blank" rel="noopener">Deutsche Telekom</a></li>
+        <li><a class="external" href="https://servify.com/security-hall-of-fame/" target="_blank" rel="noopener">Servify</a></li>
+        <li><a class="external" href="https://drive.google.com/file/d/1j0cIz18HMWnkHHAuT_0ihixecU8cQ9do/view?usp=sharing" target="_blank" rel="noopener">Ministry of Education, NZ</a></li>
+        <li><a class="external" href="https://drive.google.com/file/d/16Va9NQwJxRxW-u8RBbToFhdpMo3JjpWa/view?usp=sharing" target="_blank" rel="noopener">Drexel University</a></li>
+      </ul></template>
+</body>
+</html>
+

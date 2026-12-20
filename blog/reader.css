@@ -1,0 +1,15 @@
+@font-face{font-family:Plex;src:url('../assets/fonts/plex.woff2');font-weight:400}
+@font-face{font-family:Plex;src:url('../assets/fonts/plex-semibold.woff2');font-weight:600}
+:root{background:#0d1117;color:#e6edf3;font:16px/1.7 Plex,monospace;color-scheme:dark}
+body{max-width:46rem;margin:auto;padding:2rem 1rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap}
+a{color:#58b5ff;text-underline-offset:2px}
+a:hover{color:#b3ddff}
+h1,h2{line-height:1.3;font-weight:600;overflow-wrap:anywhere}
+h1{font-size:2rem;margin:.75em 0 .67em}
+h2{font-size:1.5rem;margin:1em 0 .67em}
+.meta,footer{color:#9aa7b5;font-size:.85rem}
+article{margin:0 0 1.15em}
+article p{margin:.12em 0}
+.next,footer{border-top:1px solid #30363d;padding-top:1.5rem;margin-top:2.1rem;justify-content:space-between}
+@media(max-width:520px){body{padding:1.6rem 1.15rem}h1{font-size:1.8rem}}

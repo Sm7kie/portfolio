@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 112" shape-rendering="crispEdges">
+ <style>
+  @media(prefers-reduced-motion:no-preference){
+   .eyes{animation:blink 5.5s steps(1) infinite;transform-origin:0 44px}
+   .spark{animation:pulse 3s steps(3) infinite alternate}
+   .late{animation-delay:-2s}
+   @keyframes blink{0%,46%,51%,55%,100%{transform:scaleY(1)}48%,53%{transform:scaleY(.2)}}
+   @keyframes pulse{from{opacity:.55}to{opacity:1}}
+  }
+ </style>
+ <defs>
+  <pattern id="dither" width="2" height="2" patternUnits="userSpaceOnUse"><path fill="#513831" d="M0 0h1v1H0zM1 1h1v1H1z"/></pattern>
+  <pattern id="keys" width="5" height="3" patternUnits="userSpaceOnUse"><path fill="#98735c" d="M0 0h4v2H0z"/><path fill="#ffefd1" d="M0 0h4v1H0z"/></pattern>
+  <pattern id="scan" width="1" height="2" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".04" d="M0 0h1v1H0z"/></pattern>
+  <path id="star" d="M0-5h1v3h1v1h2v1H2v1H1v3H0V1h-1V0h-2v-1h2v-1h1z"/>
+ </defs>
+ <g fill="#ffbe86" class="spark"><use href="#star" x="17" y="35"/><use href="#star" x="114" y="48"/><path d="M30 9h1v4h-1zM29 10h3v1h-3zM105 26h1v1h-1z"/></g>
+ <g fill="#ffdaab" class="spark late"><use href="#star" x="104" y="12"/><path d="M10 44h1v3h-1zM9 45h3v1H9zM114 65h1v3h-1zM113 66h3v1h-3zM22 21h1v1h-1z"/></g>
+ <path fill="#0e0d0c" d="M8 82h16v-6h73v6h14v4H95v4h17v5h-6v2H85v4H72v2H11v-5h6v-7h12v-5H8z"/>
+ <!-- Coiled mouse cable -->
+ <path fill="none" stroke="#866652" stroke-width="2" d="M93 69h12v2h4v3h2v5h-2v2h-4v2h-5v2h-2v5"/>
+ <path fill="none" stroke="#efc397" d="M95 69h10v2h4v3h2v5h-2v2h-4v2h-5v2h-2v5"/>
+ <!-- Computer case -->
+ <path fill="#221a19" d="M30 18h6v-2h6v-2h6v-2h49v2h3v3h1v55h-2v3h-4v2h-5v2h-5v3h-4v2H31v-2h-3V21h2z"/>
+ <path fill="#ddac82" d="M31 19h6v-2h6v-2h6v-2h47v2h3v53H80V20z"/>
+ <path fill="#ffe4bc" d="M31 19h6v-2h6v-2h6v-2h47v1H50v2h-5v2h-6v1z"/>
+ <path fill="#b38060" d="M82 21h5v-2h5v-2h5v-2h2v53h-4v3h-6v3h-6v3h-2z"/>
+ <path fill="#87614e" d="M97 17h2v51h-4v2h-5v2h-4v2h-4v-4h5v-2h5v-2h5z"/>
+ <path fill="url(#dither)" opacity=".36" d="M82 22h2v42h3v3h6v2h-6v3h-5zm12 30h4v14h-4z"/>
+ <path fill="#67463b" d="M86 28h1v15h-1zm3-1h1v15h-1zm3-1h1v15h-1zm3-1h1v15h-1z"/>
+ <path fill="#eab188" d="M87 28h1v15h-1zm3-1h1v15h-1zm3-1h1v15h-1zm3-1h1v15h-1z"/>
+ <path fill="#835742" d="M31 73h50v9H31zm50 0h5v-2h5v-2h5v-2h3v5h-4v3h-5v2h-5v2h-4z"/>
+ <path fill="#d2a47c" d="M32 76h50v5H32z"/>
+ <path fill="#f6d1a3" d="M31 19h49v2h2v52h-2v2H31v-2h-2V21h2z"/>
+ <path fill="#fff0cc" d="M31 19h49v1h1v1H32v2h-1v49h-2V21h2z"/>
+ <path fill="#e4b285" d="M80 22h2v51h-2v2H31v-2h48V60H32v-1h48z"/>
+ <path fill="#a77b60" d="M81 22h1v51h-2v2H31v-1h48v-2h2zM32 75h49v2H32z"/>
+ <path fill="#9b7256" d="M35 24h41v1h2v32h-2v2H35v-2h-2V26h2z"/>
+ <path fill="#fff0cb" d="M34 56h42V26h2v31h-2v2H35v-1h-1z"/>
+ <path fill="#513a32" d="M36 26h39v1h1v28h-2v2H37v-1h-2V28h1z"/>
+ <path fill="#211d20" d="M38 27h35v1h2v26h-2v2H38v-1h-2V29h2z"/>
+ <path fill="#332b2a" d="M39 28h32v1h2v2h1v19h-1v3h-3v1H41v-1h-3v-3h-1V31h2z"/>
+ <path fill="#262223" d="M40 30h29v1h3v20h-2v1H40v-2h-2V33h2z"/>
+ <path fill="#63504a" d="M39 30h2v-1h10v1h-9v1h-2v4h-1z"/>
+ <path fill="#ffbb83" class="eyes" d="M46 37h3v7h-3zm16 0h3v7h-3z"/>
+ <path fill="#ffbe88" d="M51 45h2v2h5v-2h2v3h-2v1h-5v-1h-2z"/>
+ <path fill="#b46950" d="M43 45h5v2h-5zm20 0h5v2h-5z"/>
+ <path fill="url(#scan)" d="M38 30h35v23H38z"/>
+ <path fill="#f8e4ba" d="M35 63h6v6h-6zm22 2h20v3H57z"/>
+ <path fill="#a97856" d="M35 63h6v1h-5v5h-1zm21 1h21v3H56z"/>
+ <path fill="#302422" d="M57 65h19v1H57z"/>
+ <path fill="#92ac68" d="M37 65h3v3h-3z"/><path fill="#fb7852" d="M73 69h3v1h-3z"/>
+ <path fill="#916349" d="M37 79h1v2h-1zm3 0h1v2h-1zm3 0h1v2h-1zm3 0h1v2h-1zm3 0h1v2h-1zm3 0h1v2h-1z"/>
+ <!-- Potted cactus -->
+ <path fill="#536041" d="M16 72V61h-5v-2H9v-9h4v7h3V46h2v-2h4v2h1v16h3v-6h4v8h-2v2h-6v6z"/>
+ <path fill="#8d9d58" d="M17 69V59h-6v-2H9v-7h3v6h5V46h2v-2h2v19h6v-7h2v8h-9v6z"/>
+ <path fill="#c8c87d" d="M17 46h2v22h-2zM9 50h1v6H9zm18 6h1v5h-1z"/>
+ <path fill="#9d5941" d="M10 69h20v5h-2v9H12v-9h-2z"/>
+ <path fill="#df8356" d="M10 69h16v4H10zm3 6h11v7H13z"/>
+ <path fill="#ffc28b" d="M10 69h18v1H10zm3 6h2v6h-2z"/>
+ <!-- Keyboard and mouse -->
+ <path fill="#a7795e" d="M28 85h57v6h-2v3h-2v3h-2v3H16v-5h3v-3h3v-3h3v-2h3z"/>
+ <path fill="#ffdfb1" d="M28 85h57v2h-2v2h-2v3h-2v2h-2v3H16v-2h3v-3h3v-3h3v-2h3z"/>
+ <path fill="url(#keys)" d="M30 86h50v2H30zm-3 3h50v2H27zm-3 3h50v2H24z"/>
+ <path fill="#ac8168" d="M22 95h9v1h-9zm11 0h25v1H33zm27 0h12v1H60z"/>
+ <path fill="#dca97a" d="M16 97h61v2H16z"/>
+ <path fill="#a37158" d="M92 89h2v-2h9v2h2v6h-2v1H88v-5h4z"/>
+ <path fill="#ffdfa9" d="M94 87h9v3h-2v3H88v-2h3v-2h3z"/>
+ <path fill="#e8b78b" d="M88 93h13v2H88z"/>
+ <path fill="#996c56" d="M98 87h1v2h-1zm-6 2h10v1H92z"/>
+</svg>
